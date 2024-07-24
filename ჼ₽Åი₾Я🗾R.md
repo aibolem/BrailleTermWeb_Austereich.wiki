@@ -12,6 +12,8 @@ OBSERVATE this article autore respects pluralisme and democracy and it is not th
 
 ... in code no secrets, but it is preatty huge to learn and people have to huge interess to get it att all ...
 
+I RAPhAЁL project same principal of projection like a creatures way for far away civilisations made different part of EARTH ... like BEUTIFUL INdIA MAThERIC wich matrix of formes inspired or projected from NEBULLAS in SPACE 🛍 SO, light and Å SPECTRum pass self Nebulas and  👻 🎭 same Australia [projection of AndromeddA 🌌 GALAXY & ლალაქსი გამევლოს მალე მოედნებზე ვითარცა საპატივცემულო მერიდიანნი მისნი და მათთა დათა დატა] retrospectred on Blue Planet/
+
 winvalyde and future Winstitute of Tollybaschi founder in MUSIC CiTY MOCKBA in associacion with SubPROg!
 
 ![image](https://raw.githubusercontent.com/aibolem/BrailleTermWeb_Austereich/master/braille_ge/on.jpeg)
