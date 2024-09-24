@@ -1,6 +1,8 @@
 [Welcome to the BrailleTermWeb wiki!
 ](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/)
 
+https://github.com/barionleg/dbRAIllE_Y_AW/wiki Autres
+
 Austereich = Automatic speech translations / tålkning & auf anderem 🌎 planeter: _ Aus Ter e ich ...
 
 Mjau!
