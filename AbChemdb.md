@@ -1,7 +1,7 @@
 [Welcome to the AbChemdb wiki! შელქომ ტუ Tყე აბცხიტ DB შიკი!
 ](https://github.com/aibolem/AbChemdb/wiki)
 
-[Chemie Braile](https://github.com/aibolem/AbChemdb/)
+# [BRAILLE Chemistry d'brAillE ✨](https://github.com/aibolem/AbChemdb/)
 
 https://aibolem.github.io/AbChemdb/chemistry/index.html
 
