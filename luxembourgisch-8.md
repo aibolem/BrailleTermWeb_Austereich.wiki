@@ -1,4 +1,5 @@
-luxembourgisch 8 [ÅTTA]
+[luxembourgisch 8 [ÅTTA]](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/luxembourgisch-8)
+
 
 https://aibolem.github.io/BrailleTermWeb_Austereich/luxembourgisch_atta/luxembourgisch_8.pdf
 
