@@ -21,6 +21,18 @@ https://aibolem.github.io/BrailleTermWeb_Austereich/braille_ru/Text_v_braille/te
 
 Owner of [www.facebook.com/Georgien.fr](https://www.facebook.com/Georgien.fr) & speaker of our [grandparents](https://www.facebook.com/2OTAN) who contact oss aus der 🛰 SATELLITES C₽yTHu©KA℞ mäster of NOTAS 🎶 at Musical Bourg MOCKBARußIჼ from word MO©iKBABE [EbernaVakerad & ₽o©k$ирпванные] ... My father ДвÅRgoNAUTiLJUS Chorégraphe and Classi©kær, but 🥅 kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkknnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
 Dreams, sweat dreams and good fly to other 🌎 planets ...
+
+___
+___
+
+Mende'LeeвARdaveliD3e PERIOD* ELEMENET TbIics 2025.05.04 PARIS, FRANCE, EurOPE 😋
+
+*period = punctuation [see image below]
+
+![image](https://github.com/user-attachments/assets/3b1fc779-1971-458b-8916-456da779210d)
+
+___
+___
  
 [Download Realeases](https://github.com/aibolem/BrailleTermWeb_Austereich/releases/tag/2.2)
 
