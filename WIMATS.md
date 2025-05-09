@@ -1,4 +1,10 @@
-WIMATS
+[WIMATS](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/WIMATS)
 
 
 https://en.wikipedia.org/wiki/WIMATS
+
+WIMATS is an [application software](https://en.wikipedia.org/wiki/Application_software) to transcribe mathematical and scientific text input into [braille script](https://en.wikipedia.org/wiki/Braille_script) in [braille presses](https://en.wikipedia.org/w/index.php?title=Braille_press&action=edit&redlink=1). Based on the [Nemeth Code](https://en.wikipedia.org/wiki/Nemeth_Code), the output can be printed in a variety of [braille embossers](https://en.wikipedia.org/wiki/Braille_embosser). This transcription software was jointly developed by [Webel Mediatronics Limited](https://en.wikipedia.org/wiki/Webel_Mediatronics_Limited) (WML) and [International Council for Education of People with Visual Impairment](https://en.wikipedia.org/w/index.php?title=International_Council_for_Education_of_People_with_Visual_Impairment&action=edit&redlink=1) (ICEVI), and was officially launched on 17 July 2006.
+
+WIMATS support inputs of [arithmetic](https://en.wikipedia.org/wiki/Arithmetic), [algebra](https://en.wikipedia.org/wiki/Algebra), [geometry](https://en.wikipedia.org/wiki/Geometry), [trigonometry](https://en.wikipedia.org/wiki/Trigonometry), [calculus](https://en.wikipedia.org/wiki/Calculus), [vector](https://en.wikipedia.org/wiki/Vector_(geometric)), [set notations](https://en.wikipedia.org/wiki/Set_notation) and [Greek alphabets](https://en.wikipedia.org/wiki/Greek_alphabet). The [graphical user interface](https://en.wikipedia.org/wiki/Graphical_user_interface) is [user friendly](https://en.wikipedia.org/wiki/User_friendly), and training does not take a long time. This software fulfills a need for the availability of mathematics and science study materials at the higher secondary and college level for [visually impaired persons](https://en.wikipedia.org/wiki/Visual_impairment).
+
+ICEVI has a presence in 185 countries; the software, developed jointly with WML, is made available through ICEVI.
