@@ -43,4 +43,8 @@ ___
 
 https://wiki.mobileread.com/wiki/BRF
 
+თქვეჼი ბოჼა ჼორche
+
+ლი ბ.
+
 Claude MONET (კლოძიავილი ანუ კლდიაwvilლი ASLAN & ÅSLÅuKA ©iმონეთი'დაჼ)
