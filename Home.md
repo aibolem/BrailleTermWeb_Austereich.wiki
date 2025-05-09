@@ -1,7 +1,8 @@
 [Welcome to the BrailleTermWeb wiki!
 ](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/)
 
-# НАРОЛЕ'ОН ВОН АРрАРТМЕНТЫ ОН ПРАСТРОЙЛ и сКАЗал AUS_TER_E_ICH = Я ИЗ ТЕРРЫ
+# НА'РОЛЕ'ОН ВОН АРрАРТМЕНТЫ ОН ПРАСТРОЙЛ и сКАЗал AUS_TER_E_ICH = Я ИЗ ТЕРРЫ
+
 
 <img src="https://github.com/aibolem/BrailleTermWeb_Austereich/blob/master/gvazulias_RutinA.png" height="200"/>
 
@@ -41,3 +42,5 @@ ___
 [Download Realeases](https://github.com/aibolem/BrailleTermWeb_Austereich/releases/tag/2.2)
 
 https://wiki.mobileread.com/wiki/BRF
+
+Claude MONET (კლოძიავილი ანუ კლდიაwvilლი ASLAN & ÅSLÅuKA ©iმონეთი'დაჼ)
