@@ -1,7 +1,9 @@
 [Welcome to the BrailleTermWeb wiki!
 ](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/)
 
-<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="200"/>
+# НАРОЛЕ'ОН ВОН АРрАРТМЕНТЫ ОН ПРАСТРОЙЛ и сКАЗал AUS_TER_E_ICH = Я ИЗ ТЕРРЫ
+
+<img src="https://github.com/aibolem/BrailleTermWeb_Austereich/blob/master/gvazulias_RutinA.png" height="200"/>
 
 https://github.com/barionleg/dbRAIllE_Y_AW/wiki Autres
 
