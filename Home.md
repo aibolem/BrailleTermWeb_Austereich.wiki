@@ -1,6 +1,8 @@
 [Welcome to the BrailleTermWeb wiki!
 ](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/)
 
+# 𓏬
+
 # НА'РОЛЕ'ОН ВОН АРрАРТМЕНТЫ ОН ПРАСТРОЙЛ и сКАЗал AUS_TER_E_ICH = Я ИЗ ТЕРРЫ
 
 
