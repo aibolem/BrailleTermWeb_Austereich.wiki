@@ -2,6 +2,13 @@
 
 **# ⠠⠓⠰⠢⠼⠃⠠⠕**
 
+```
+○○  ○○
+○●  ●○
+○●  ○●
+
+```
+
 https://designbundles.net/design-school/how-to-convert-a-jpeg-to-svg-in-inkscape
 
 https://it.wikipedia.org/wiki/Glifo_Braille_2
