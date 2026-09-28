@@ -20,6 +20,15 @@ https://aibolem.github.io/BrailleTermWeb_Austereich/Braille_Patterns/C2800.html
 
 ![image](https://github.com/aibolem/BrailleTermWeb_Austereich/assets/102619282/598a9cdf-a6d6-4ce5-bb54-381c3ee3442d)
 
+https://aibolem.github.io/BrailleTermWeb_Austereich/Braille_Patterns/n_2800.html
+
+<img width="535" height="386" alt="image" src="https://github.com/user-attachments/assets/bbc141c6-af8f-4e60-a0b9-65b1d3a6c46f" />
+
+linked from [C2800.html](https://aibolem.github.io/BrailleTermWeb_Austereich/Braille_Patterns/C2800.html) to [28FF](https://aibolem.github.io/BrailleTermWeb_Austereich/Braille_Patterns/n_2800.html#28FF)
+
+[<img width="275" height="18" alt="image" src="https://github.com/user-attachments/assets/ece71d3d-2c7a-4b57-a5ca-31e546bf1f12" />
+](https://aibolem.github.io/BrailleTermWeb_Austereich/Braille_Patterns/n_2800.html#28FF)
+
 ____
 
 # brailletranslator org ord დრო
