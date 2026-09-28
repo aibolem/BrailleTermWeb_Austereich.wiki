@@ -1,5 +1,20 @@
 # [Braille_pattern_&_Composite_numbers at aibolem/BrailleTermWeb_Austereich](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/Braille_pattern_&_Composite_numbers)
 
+[Braille_Patterns](https://en.wikipedia.org/wiki/Braille_Patterns)
+
+[<img width="92" height="92" alt="image" src="https://github.com/user-attachments/assets/032905dc-9790-415e-8dc0-8dc23c8281ce" />
+](https://en.wikipedia.org/wiki/Braille_Patterns)
+
+[Composite_numbers](https://en.wikipedia.org/wiki/Prime_number)
+
+[<img width="500" height="703" alt="image" src="https://github.com/user-attachments/assets/56a08f68-3dfc-4fdd-9985-091969a741ae" />
+](https://en.wikipedia.org/wiki/Prime_number)
+
+[π involved logarythm](https://en.wikipedia.org/wiki/Logarithm)
+
+[<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/344cb870-ee72-483e-80c5-e9cd4a1ca2ca" />
+](https://en.wikipedia.org/wiki/Logarithm)
+
 https://aibolem.github.io/BrailleTermWeb_Austereich/Braille_Patterns/C2800.html
 
 
