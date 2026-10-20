@@ -1,4 +1,4 @@
-FiRST bRAiLLE Sigჼ$
+[FiRST bRAiLLE Sigჼ$](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/bionyckelჼ-&&-ჼ₽Åი₾Я🗾R)
 
 Old "PAPE" or how probably him paint his pupile LEO DÅ ViNC 🍷 skolj för all Leogenis 👟 and 🦆 connard have more minds, then some who travelling from planet 🌏 to planet 🌏 to him, but robe him on the way or just not say thanks.
 
