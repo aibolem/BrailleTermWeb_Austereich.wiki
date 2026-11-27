@@ -1,8 +1,18 @@
 [Welcome to the BrailleTermWeb wiki!](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/)
 
+[Фильмы с тифлокомментариями](https://softovichek.ru/Katalog/KinoMp3.php)
 
+[Кин-дза-дза! (с тифлокомментариями) (комедия, реж. Георгий Данелия, 1986 г.)](https://www.youtube.com/watch?v=r7rwWwvvWBw)
 
-# НА'₽ОЛЕ'ОН ВОН АРрАРТМЕНТЫ ОН GEBAUERT (ПРАСТРОЙЛ) и сКАЗал: Austereich = 'AUS_TER_E_ICH' = 'Я ИЗ ТЕРРЫ ('🎼ჼიнcogнит𝄬Ø')
+Tiflი'$€ ₾ი Code Webb i [ძiს](https://barionleg.github.io/d3eatom/index.html) OBS! ძუ სხვაა, ძუ ძის ნაქები! Concept: "მანაქე და განაქებო ..."
+
+ცისა და დემოგრაფული კარიბჭის ვოჯაქსი (ოჯახი და თქვენი ბოჼა ჼორçAი ლი სიმონეთი ©YAMÅНÄTi და აწ მარადი Dr. კოლიაა7ბარდაველიძეს INgeniEuRoPPÆ) 
+
+&& იracle h²o 픃 
+<img width="1886" height="830" alt="Inspelning 2026-11-27 183916" src="https://github.com/user-attachments/assets/b93654d3-863a-43d8-8051-3c1a81ed19f7" />
+ 
+
+# НА'₽ОЛЕ'ОН ВОН АРрАРТМЕНТЫ ОН GEBAUERT (ПРАСТРОЙЛ) и сКÅЗал: Austereich = 'AUS_TER_E_ICH' = 'Я ИЗ ТЕРРЫ ('🎼ჼიнcogнит𝄬Ø')
 
 
 <img src="https://github.com/aibolem/BrailleTermWeb_Austereich/blob/master/gvazulias_RutinA.png" height="200"/>
