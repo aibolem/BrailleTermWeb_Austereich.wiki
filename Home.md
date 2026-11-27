@@ -8,9 +8,7 @@ Tiflი'$€ ₾ი Code Webb i [ძiს](https://barionleg.github.io/d3eatom/in
 
 ცისა და დემოგრაფული კარიბჭის ვოჯაქსი (ოჯახი და თქვენი ბოჼა ჼორçAი ლი სიმონეთი ©YAMÅНÄTi და აწ მარადი Dr. კოლიაა7ბარდაველიძეს INgeniEuRoPPÆ) 
 
-&& იracle h²o 픃 
-<img width="86" height="30" alt="Inspelning 2026-11-27 183916" src="https://github.com/user-attachments/assets/b93654d3-863a-43d8-8051-3c1a81ed19f7" />
- 
+&& იracle h²o 픃 [<img width="86" height="30" alt="Inspelning 2026-11-27 183916" src="https://github.com/user-attachments/assets/b93654d3-863a-43d8-8051-3c1a81ed19f7" />](https://ibanknatoprad.github.io/3D-PHYSICS/public/index.html) 
 
 # НА'₽ОЛЕ'ОН ВОН АРрАРТМЕНТЫ ОН GEBAUERT (ПРАСТРОЙЛ) и сКÅЗал: Austereich = 'AUS_TER_E_ICH' = 'Я ИЗ ТЕРРЫ ('🎼ჼიнcogнит𝄬Ø')
 
