@@ -1,9 +1,8 @@
-[Welcome to the BrailleTermWeb wiki!
-](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/)
+[Welcome to the BrailleTermWeb wiki!](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/)
 
 
 
-# НА'РОЛЕ'ОН ВОН АРрАРТМЕНТЫ ОН ПРАСТРОЙЛ и сКАЗал AUS_TER_E_ICH = Я ИЗ ТЕРРЫ
+# НА'₽ОЛЕ'ОН ВОН АРрАРТМЕНТЫ ОН GEBAUERT (ПРАСТРОЙЛ) и сКАЗал: Austereich = 'AUS_TER_E_ICH' = 'Я ИЗ ТЕРРЫ ('ჼიнcogнит𝄬Ø')
 
 
 <img src="https://github.com/aibolem/BrailleTermWeb_Austereich/blob/master/gvazulias_RutinA.png" height="200"/>
